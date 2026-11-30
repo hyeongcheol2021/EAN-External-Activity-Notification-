@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "key": "event:583668",
+   "source": "event",
+   "label": "행사안내",
+   "no": 583668,
+   "title": "선주인문사회연구소 학술대회 개최 안내",
+   "date": "2026-11-30",
+   "cat": "교내행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583668",
+   "first_seen": 1796075267,
+   "active": true
+  },
+  {
    "key": "앵커사업단 통섭 창의 협업 2026학년도 동계 앵커 AI-반도체 Boot Camp 반도체 Fab. 공정 실습을 통한 실무 교육 외부인 참여 가능  교육기간 2026.12.22~2026.12.24 신청기간 2026.11.26~2026.12.01",
    "source": "biskit",
    "label": "비교과 프로그램",
@@ -725,5 +737,5 @@
   "haksa",
   "news"
  ],
- "updated": 1796028159
+ "updated": 1796075267
 }
