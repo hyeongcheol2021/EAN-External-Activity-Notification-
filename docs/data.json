@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "key": "대학일자리플러스센터 통섭 소통 도전 선배 현직자 특강(겨울방학) : 기아/생산기술(차체부품생기팀) 기아 현직자가 진행하는 취업준비 특강 외부인 참여 가능  교육기간 2026.12.21~2026.12.21 신청기간 2026.12.01~2026.12.18",
+   "source": "biskit",
+   "label": "비교과 프로그램",
+   "title": "대학일자리플러스센터 통섭 소통 도전 선배 현직자 특강(겨울방학) : 기아/생산기술(차체부품생기팀) 기아 현직자가 진행하는 취업준비 특강",
+   "period": "2026.12.01~2026.12.18",
+   "url": "https://biskit.kumoh.ac.kr/",
+   "first_seen": 1796120284,
+   "active": true
+  },
+  {
+   "key": "대학일자리플러스센터 통섭 소통 도전 선배 현직자 특강(겨울방학) : 현대오토에버/ERP개발 현대오토에버 현직자가 진행하는 취업준비 특강 외부인 참여 가능  교육기간 2026.12.22~2026.12.22 신청기간 2026.12.01~2026.12.19",
+   "source": "biskit",
+   "label": "비교과 프로그램",
+   "title": "대학일자리플러스센터 통섭 소통 도전 선배 현직자 특강(겨울방학) : 현대오토에버/ERP개발 현대오토에버 현직자가 진행하는 취업준비 특강",
+   "period": "2026.12.01~2026.12.19",
+   "url": "https://biskit.kumoh.ac.kr/",
+   "first_seen": 1796120284,
+   "active": true
+  },
+  {
    "key": "event:583668",
    "source": "event",
    "label": "행사안내",
@@ -10,16 +30,6 @@
    "cat": "교내행사",
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583668",
    "first_seen": 1796075267,
-   "active": true
-  },
-  {
-   "key": "앵커사업단 통섭 창의 협업 2026학년도 동계 앵커 AI-반도체 Boot Camp 반도체 Fab. 공정 실습을 통한 실무 교육 외부인 참여 가능  교육기간 2026.12.22~2026.12.24 신청기간 2026.11.26~2026.12.01",
-   "source": "biskit",
-   "label": "비교과 프로그램",
-   "title": "앵커사업단 통섭 창의 협업 2026학년도 동계 앵커 AI-반도체 Boot Camp 반도체 Fab. 공정 실습을 통한 실무 교육",
-   "period": "2026.11.26~2026.12.01",
-   "url": "https://biskit.kumoh.ac.kr/",
-   "first_seen": 1796028159,
    "active": true
   },
   {
@@ -33,6 +43,16 @@
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583493",
    "first_seen": 1796028159,
    "active": true
+  },
+  {
+   "key": "앵커사업단 통섭 창의 협업 2026학년도 동계 앵커 AI-반도체 Boot Camp 반도체 Fab. 공정 실습을 통한 실무 교육 외부인 참여 가능  교육기간 2026.12.22~2026.12.24 신청기간 2026.11.26~2026.12.01",
+   "source": "biskit",
+   "label": "비교과 프로그램",
+   "title": "앵커사업단 통섭 창의 협업 2026학년도 동계 앵커 AI-반도체 Boot Camp 반도체 Fab. 공정 실습을 통한 실무 교육",
+   "period": "2026.11.26~2026.12.01",
+   "url": "https://biskit.kumoh.ac.kr/",
+   "first_seen": 1796028159,
+   "active": false
   },
   {
    "key": "앵커사업단 통섭 창의 협업 2026년 반도체 공정기술 직무부트캠프(4차, 포항) 나노융합기술원 소자 공정 장비를 활용한 실습교육 외부인 참여 가능  교육기간 2027.01.11~2027.01.14 신청기간 2026.11.27~2026.12.30",
@@ -139,18 +159,6 @@
    "active": false
   },
   {
-   "key": "event:583177",
-   "source": "event",
-   "label": "행사안내",
-   "no": 583177,
-   "title": "[사회봉사센터] 사회봉사 교과목 수기 공모전 결과",
-   "date": "2026-11-24",
-   "cat": "교내행사",
-   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583177",
-   "first_seen": 1795544076,
-   "active": true
-  },
-  {
    "key": "event:583192",
    "source": "event",
    "label": "행사안내",
@@ -161,6 +169,18 @@
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583192",
    "first_seen": 1795544076,
    "active": true
+  },
+  {
+   "key": "event:583177",
+   "source": "event",
+   "label": "행사안내",
+   "no": 583177,
+   "title": "[사회봉사센터] 사회봉사 교과목 수기 공모전 결과",
+   "date": "2026-11-24",
+   "cat": "교내행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583177",
+   "first_seen": 1795544076,
+   "active": false
   },
   {
    "key": "슈퍼컴퓨팅센터 통섭 창의 도전 Omniverse 캠퍼스 디지털 트윈 과정 실습 중심 교육 외부인 참여 불가능  교육기간 2026.12.08~2026.12.11 신청기간 2026.11.25~2026.12.04",
@@ -737,5 +757,5 @@
   "haksa",
   "news"
  ],
- "updated": 1796075267
+ "updated": 1796120284
 }
