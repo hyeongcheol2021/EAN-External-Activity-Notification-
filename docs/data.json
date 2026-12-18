@@ -1,6 +1,88 @@
 {
  "items": [
   {
+   "key": "학생상담센터 통섭 소통 협업 (취업상담연계등록)2026학년도 2학기 이음멘토링 프로그램 복학생의 적응지원 외부인 참여 불가능  교육기간 2026.09.01~2026.12.25 신청기간 2026.09.01~2026.12.25",
+   "source": "biskit",
+   "label": "비교과 프로그램",
+   "title": "학생상담센터 통섭 소통 협업 (취업상담연계등록)2026학년도 2학기 이음멘토링 프로그램 복학생의 적응지원",
+   "period": "2026.09.01~2026.12.25",
+   "url": "https://biskit.kumoh.ac.kr/",
+   "first_seen": 1797579025,
+   "active": true
+  },
+  {
+   "key": "event:584341",
+   "source": "event",
+   "label": "행사안내",
+   "no": 584341,
+   "title": "[영남사이버대학교] 2027 YCU 숏폼 공모전 개최",
+   "date": "2026-12-09",
+   "cat": "교외행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584341",
+   "first_seen": 1797579025,
+   "active": true
+  },
+  {
+   "key": "event:584472",
+   "source": "event",
+   "label": "행사안내",
+   "no": 584472,
+   "title": "[사회봉사센터] 2026학년도 사회봉사 교과목 수기공모전 우수작 안내",
+   "date": "2026-12-10",
+   "cat": "교내행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584472",
+   "first_seen": 1797579025,
+   "active": true
+  },
+  {
+   "key": "event:584871",
+   "source": "event",
+   "label": "행사안내",
+   "no": 584871,
+   "title": "[COSS사업단] 2026 인천앵커센터 연해커톤 경진대회 참가모집",
+   "date": "2026-12-15",
+   "cat": "교외행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584871",
+   "first_seen": 1797579025,
+   "active": true
+  },
+  {
+   "key": "event:584564",
+   "source": "event",
+   "label": "행사안내",
+   "no": 584564,
+   "title": "2026년 국립대학육성사업 참여 수기 공모전",
+   "date": "2026-12-10",
+   "cat": "교내행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584564",
+   "first_seen": 1797579025,
+   "active": true
+  },
+  {
+   "key": "news:583781",
+   "source": "news",
+   "label": "일반소식",
+   "no": 583781,
+   "title": "「2026년 창업중심대학 G-Bridge 챌린지 창업아이디어 경진대회」  모집 공고 안내",
+   "date": "2026-12-02",
+   "cat": "부속기관",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_03.do?mode=view&articleNo=583781",
+   "first_seen": 1797579025,
+   "active": true
+  },
+  {
+   "key": "news:584640",
+   "source": "news",
+   "label": "일반소식",
+   "no": 584640,
+   "title": "「제6회 전국 장애, 非장애 대학(원)생 창업경진대회」  모집 공고 안내",
+   "date": "2026-12-11",
+   "cat": "부속기관",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_03.do?mode=view&articleNo=584640",
+   "first_seen": 1797579025,
+   "active": true
+  },
+  {
    "key": "앵커사업단 통섭 창의 협업 2026학년도 동계 앵커 AI 해커톤 에이전틱(Agentic) AI 활용 및 AI와 협업하는 전략적 기획 역량 등 함양을 통한 실무 인재 양성 외부인 참여 불가능  교육기간 2027.01.12~2027.01.13 신청기간 2026.12.17~2026.12.24",
    "source": "biskit",
    "label": "비교과 프로그램",
@@ -48,7 +130,7 @@
    "period": "2026.12.02~2026.12.18",
    "url": "https://biskit.kumoh.ac.kr/",
    "first_seen": 1796889981,
-   "active": true
+   "active": false
   },
   {
    "key": "앵커사업단 통섭 창의 협업 2026년 반도체 취업 역량강화 실전면접 취업캠프 반도체 분야 특화 캠프로 운영하며, 현직 기업 인사담당자 연계 면접 시뮬레이션 및 모의면접 진행 외부인 참여 불가능  교육기간 2027.01.13~2027.01.15 신청기간 2026.12.09~2026.12.29",
@@ -140,7 +222,7 @@
    "cat": "교내행사",
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583668",
    "first_seen": 1796075267,
-   "active": true
+   "active": false
   },
   {
    "key": "event:583493",
@@ -152,7 +234,7 @@
    "cat": "교외행사",
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583493",
    "first_seen": 1796028159,
-   "active": true
+   "active": false
   },
   {
    "key": "앵커사업단 통섭 창의 협업 2026학년도 동계 앵커 AI-반도체 Boot Camp 반도체 Fab. 공정 실습을 통한 실무 교육 외부인 참여 가능  교육기간 2026.12.22~2026.12.24 신청기간 2026.11.26~2026.12.01",
@@ -234,7 +316,7 @@
    "cat": "교외행사",
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583263",
    "first_seen": 1795606781,
-   "active": true
+   "active": false
   },
   {
    "key": "event:583265",
@@ -246,7 +328,7 @@
    "cat": "교외행사",
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583265",
    "first_seen": 1795606781,
-   "active": true
+   "active": false
   },
   {
    "key": "선주인문사회연구소 통섭 소통 창의 [인문사회 특강] <시민의 정책 참여와 지역사회의 변화: 구미시 버스 정책의 사례> 시민이 현장에서 발견한 문제를 기록하고 행정에 개선을 요구하는 과정을 살펴보고 정책 제안 제시 외부인 참여 불가능  교육기간 2026.12.02~2026.12.02 신청기간 2026.11.25~2026.12.03",
@@ -278,7 +360,7 @@
    "cat": "교외행사",
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=583192",
    "first_seen": 1795544076,
-   "active": true
+   "active": false
   },
   {
    "key": "event:583177",
@@ -586,7 +668,7 @@
    "cat": "부속기관",
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_03.do?mode=view&articleNo=582368",
    "first_seen": 1794567748,
-   "active": true
+   "active": false
   },
   {
    "key": "event:582338",
@@ -695,18 +777,6 @@
    "active": true
   },
   {
-   "key": "news:581203",
-   "source": "news",
-   "label": "일반소식",
-   "no": 581203,
-   "title": "[초연결연구센터] 2026 무인이동체 아이디어 경진대회 참가팀 모집",
-   "date": "2026-11-02",
-   "cat": "부속기관",
-   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_03.do?mode=view&articleNo=581203",
-   "first_seen": 1794376846,
-   "active": true
-  },
-  {
    "key": "news:574810",
    "source": "news",
    "label": "일반소식",
@@ -717,6 +787,18 @@
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_03.do?mode=view&articleNo=574810",
    "first_seen": 1794376846,
    "active": true
+  },
+  {
+   "key": "news:581203",
+   "source": "news",
+   "label": "일반소식",
+   "no": 581203,
+   "title": "[초연결연구센터] 2026 무인이동체 아이디어 경진대회 참가팀 모집",
+   "date": "2026-11-02",
+   "cat": "부속기관",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_03.do?mode=view&articleNo=581203",
+   "first_seen": 1794376846,
+   "active": false
   },
   {
    "key": "앵커사업단 통섭 소통 창의 ADsP 데이터분석 준전문가 자격 취득 과정(방위산업 데이터 분석 및 엔지니어링 4차 교육) ADsP(데이터분석준전문가)과정 자격증 특강 외부인 참여 가능  교육기간 2026.12.28~2026.12.31 신청기간 2026.11.09~2026.12.17",
@@ -867,5 +949,5 @@
   "haksa",
   "news"
  ],
- "updated": 1797487653
+ "updated": 1797579025
 }
