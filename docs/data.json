@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "key": "event:585679",
+   "source": "event",
+   "label": "행사안내",
+   "no": 585679,
+   "title": "EY한영 대학생 사업계획 경연대회 개최",
+   "date": "2026-12-28",
+   "cat": "교외행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=585679",
+   "first_seen": 1798833587,
+   "active": true
+  },
+  {
+   "key": "news:585805",
+   "source": "news",
+   "label": "일반소식",
+   "no": 585805,
+   "title": "[초광역성장엔진인재육성사업] 2027 산학연계 브릿지 메가 솔버톤 경진대회 참가자 모집",
+   "date": "2026-12-29",
+   "cat": "부속기관",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_03.do?mode=view&articleNo=585805",
+   "first_seen": 1798833587,
+   "active": true
+  },
+  {
    "key": "취업지원본부 통섭 창의 도전 [취업지원팀] 대기업 직무적성검사 온라인 모의시험(공기업 중복신청 가능) 대기업종합 직무적성검사 온라인 모의시험 외부인 참여 불가능  교육기간 2027.01.11~2027.01.24 신청기간 2026.12.30~2027.01.06",
    "source": "biskit",
    "label": "비교과 프로그램",
@@ -211,54 +235,6 @@
    "active": false
   },
   {
-   "key": "event:584341",
-   "source": "event",
-   "label": "행사안내",
-   "no": 584341,
-   "title": "[영남사이버대학교] 2027 YCU 숏폼 공모전 개최",
-   "date": "2026-12-09",
-   "cat": "교외행사",
-   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584341",
-   "first_seen": 1797579025,
-   "active": true
-  },
-  {
-   "key": "event:584472",
-   "source": "event",
-   "label": "행사안내",
-   "no": 584472,
-   "title": "[사회봉사센터] 2026학년도 사회봉사 교과목 수기공모전 우수작 안내",
-   "date": "2026-12-10",
-   "cat": "교내행사",
-   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584472",
-   "first_seen": 1797579025,
-   "active": true
-  },
-  {
-   "key": "event:584871",
-   "source": "event",
-   "label": "행사안내",
-   "no": 584871,
-   "title": "[COSS사업단] 2026 인천앵커센터 연해커톤 경진대회 참가모집",
-   "date": "2026-12-15",
-   "cat": "교외행사",
-   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584871",
-   "first_seen": 1797579025,
-   "active": true
-  },
-  {
-   "key": "event:584564",
-   "source": "event",
-   "label": "행사안내",
-   "no": 584564,
-   "title": "2026년 국립대학육성사업 참여 수기 공모전",
-   "date": "2026-12-10",
-   "cat": "교내행사",
-   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584564",
-   "first_seen": 1797579025,
-   "active": true
-  },
-  {
    "key": "news:583781",
    "source": "news",
    "label": "일반소식",
@@ -281,6 +257,54 @@
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_03.do?mode=view&articleNo=584640",
    "first_seen": 1797579025,
    "active": true
+  },
+  {
+   "key": "event:584341",
+   "source": "event",
+   "label": "행사안내",
+   "no": 584341,
+   "title": "[영남사이버대학교] 2027 YCU 숏폼 공모전 개최",
+   "date": "2026-12-09",
+   "cat": "교외행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584341",
+   "first_seen": 1797579025,
+   "active": false
+  },
+  {
+   "key": "event:584472",
+   "source": "event",
+   "label": "행사안내",
+   "no": 584472,
+   "title": "[사회봉사센터] 2026학년도 사회봉사 교과목 수기공모전 우수작 안내",
+   "date": "2026-12-10",
+   "cat": "교내행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584472",
+   "first_seen": 1797579025,
+   "active": false
+  },
+  {
+   "key": "event:584871",
+   "source": "event",
+   "label": "행사안내",
+   "no": 584871,
+   "title": "[COSS사업단] 2026 인천앵커센터 연해커톤 경진대회 참가모집",
+   "date": "2026-12-15",
+   "cat": "교외행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584871",
+   "first_seen": 1797579025,
+   "active": false
+  },
+  {
+   "key": "event:584564",
+   "source": "event",
+   "label": "행사안내",
+   "no": 584564,
+   "title": "2026년 국립대학육성사업 참여 수기 공모전",
+   "date": "2026-12-10",
+   "cat": "교내행사",
+   "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_02.do?mode=view&articleNo=584564",
+   "first_seen": 1797579025,
+   "active": false
   },
   {
    "key": "학생상담센터 통섭 소통 협업 (취업상담연계등록)2026학년도 2학기 이음멘토링 프로그램 복학생의 적응지원 외부인 참여 불가능  교육기간 2026.09.01~2026.12.25 신청기간 2026.09.01~2026.12.25",
@@ -996,7 +1020,7 @@
    "cat": "부속기관",
    "url": "https://www.kumoh.ac.kr/ko/sub06_01_01_03.do?mode=view&articleNo=574810",
    "first_seen": 1794376846,
-   "active": true
+   "active": false
   },
   {
    "key": "news:581203",
@@ -1159,5 +1183,5 @@
   "haksa",
   "news"
  ],
- "updated": 1798594317
+ "updated": 1798833587
 }
